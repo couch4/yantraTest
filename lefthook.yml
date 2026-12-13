@@ -1,0 +1,13 @@
+pre-commit:
+  parallel: true
+  commands:
+    lint:
+      root: frontend/
+      glob: "*.{ts,tsx}"
+      run: bunx eslint {staged_files}
+    types:
+      root: frontend/
+      run: bun typecheck
+    tests:
+      root: frontend/
+      run: bun run test

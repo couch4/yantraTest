@@ -14,7 +14,7 @@ const Backdrop = styled.div<{ $open: boolean }>`
   opacity: ${({ $open }) => ($open ? 1 : 0)};
   pointer-events: ${({ $open }) => ($open ? "auto" : "none")};
   transition: opacity 160ms ease;
-  z-index: 39;
+  z-index: calc(var(--layer-drawer) - 1);
 `;
 
 const Panel = styled.aside<{ $open: boolean }>`
@@ -30,7 +30,7 @@ const Panel = styled.aside<{ $open: boolean }>`
   flex-direction: column;
   transform: translateX(${({ $open }) => ($open ? "0" : "100%")});
   transition: transform 200ms ease;
-  z-index: 40;
+  z-index: var(--layer-drawer);
 `;
 
 const Header = styled.header`
@@ -130,8 +130,8 @@ export function AssistantDrawer() {
           <div className="status">
             <span className={`dot${connected ? " connected" : ""}`} />
             <Button
-              $variant="ghost"
-              $size="sm"
+              tone="ghost"
+              size="sm"
               onClick={() => dispatch(closeAssistant())}
             >
               Close
@@ -177,7 +177,7 @@ export function AssistantDrawer() {
             placeholder="Ask the assistant…"
             aria-label="Assistant message"
           />
-          <Button type="submit" $size="sm" disabled={!connected}>
+          <Button type="submit" tone="primary" size="sm" disabled={!connected}>
             Send
           </Button>
         </InputForm>

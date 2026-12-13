@@ -17,6 +17,24 @@ function makeTestStore() {
   });
 }
 
+/**
+ * The injected styled-components rules whose selector is one of `el`'s classes
+ * followed by `suffix` (e.g. "::-webkit-scrollbar-thumb"), as declaration text.
+ * jsdom has no computed style for pseudo-elements, so tests read the rule.
+ */
+export function ruleFor(el: Element, suffix: string): string {
+  const css = Array.from(document.querySelectorAll("style"))
+    .map((s) => s.textContent ?? "")
+    .join("");
+  const selectors = Array.from(el.classList).map((c) => `.${c}${suffix}`);
+  const found: string[] = [];
+  for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    const list = m[1].split(",").map((s) => s.trim());
+    if (list.some((s) => selectors.includes(s))) found.push(m[2]);
+  }
+  return found.join("");
+}
+
 export function renderWithProviders(ui: ReactNode) {
   const store = makeTestStore();
   return render(

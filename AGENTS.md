@@ -27,3 +27,7 @@ with the code.
 - Reading these files.
 - Answering the candidate's questions, measuring values, or explaining code, as
   long as the candidate writes the notes themselves.
+
+## Project skills
+
+can be found in `.claude/skills/`

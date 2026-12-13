@@ -12,9 +12,9 @@ describe("NotesPanel", () => {
         notes={[]}
       />,
     );
-    expect(screen.queryByLabelText(/add a note/i)).not.toBeInTheDocument();
+    expect(screen.queryByLabelText(/add a comment/i)).not.toBeInTheDocument();
     expect(
-      screen.getByText(/notes can be added once this trade/i),
+      screen.getByText(/comments can be added once this trade/i),
     ).toBeInTheDocument();
   });
 
@@ -26,9 +26,9 @@ describe("NotesPanel", () => {
         notes={[]}
       />,
     );
-    expect(screen.getByLabelText(/add a note/i)).toBeInTheDocument();
+    expect(screen.getByLabelText(/add a comment/i)).toBeInTheDocument();
     expect(
-      screen.getByRole("button", { name: /save note/i }),
+      screen.getByRole("button", { name: /submit/i }),
     ).toBeInTheDocument();
   });
 });

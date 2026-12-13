@@ -1,184 +1,184 @@
 /* Design system tokens (light + dark), generated from the system. Do not hand-edit.
    Source of truth: design/reference.html. Raise disagreements in docs/DECISIONS.md. */
-@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap");
 
-:root{
-  --grey-000: #FFFFFF;
-  --grey-050: #F0F2F1;
-  --grey-100: #DFE2E1;
-  --grey-150: #D5D8D7;
-  --grey-200: #BEC2C0;
-  --grey-300: #8C908F;
-  --grey-400: #686D6B;
-  --grey-500: #4C514F;
-  --grey-600: #3F4342;
+:root {
+  --grey-000: #ffffff;
+  --grey-050: #f0f2f1;
+  --grey-100: #dfe2e1;
+  --grey-150: #d5d8d7;
+  --grey-200: #bec2c0;
+  --grey-300: #8c908f;
+  --grey-400: #686d6b;
+  --grey-500: #4c514f;
+  --grey-600: #3f4342;
   --grey-700: #323635;
-  --grey-750: #2B2F2D;
+  --grey-750: #2b2f2d;
   --grey-800: #242726;
-  --grey-900: #181B1A;
-  --mint-050: #D5FCED;
-  --mint-100: #88FBD5;
-  --mint-150: #18F3C2;
-  --mint-200: #00E1B5;
-  --mint-300: #00A78B;
-  --mint-400: #007E6C;
-  --mint-500: #1A5C51;
-  --mint-700: #1C3C37;
-  --mint-800: #172B28;
-  --green-050: #E3F9DE;
-  --green-100: #CDECC6;
-  --green-200: #9FD194;
-  --green-300: #57A346;
-  --green-400: #3C7E2C;
-  --green-500: #305C26;
-  --green-700: #263C21;
-  --green-800: #1D2B1A;
-  --yellow-050: #FDF1D4;
-  --yellow-100: #F4DFB5;
-  --yellow-200: #EFB81C;
-  --yellow-300: #BC8D03;
+  --grey-900: #181b1a;
+  --mint-050: #d5fced;
+  --mint-100: #88fbd5;
+  --mint-150: #18f3c2;
+  --mint-200: #00e1b5;
+  --mint-300: #00a78b;
+  --mint-400: #007e6c;
+  --mint-500: #1a5c51;
+  --mint-700: #1c3c37;
+  --mint-800: #172b28;
+  --green-050: #e3f9de;
+  --green-100: #cdecc6;
+  --green-200: #9fd194;
+  --green-300: #57a346;
+  --green-400: #3c7e2c;
+  --green-500: #305c26;
+  --green-700: #263c21;
+  --green-800: #1d2b1a;
+  --yellow-050: #fdf1d4;
+  --yellow-100: #f4dfb5;
+  --yellow-200: #efb81c;
+  --yellow-300: #bc8d03;
   --yellow-400: #886602;
-  --yellow-500: #664B01;
-  --yellow-700: #43330B;
-  --yellow-800: #30250C;
-  --red-050: #FFEDEA;
-  --red-100: #FFD7CF;
-  --red-200: #FAA99A;
-  --red-300: #E37360;
-  --red-400: #B04433;
+  --yellow-500: #664b01;
+  --yellow-700: #43330b;
+  --yellow-800: #30250c;
+  --red-050: #ffedea;
+  --red-100: #ffd7cf;
+  --red-200: #faa99a;
+  --red-300: #e37360;
+  --red-400: #b04433;
   --red-500: #833226;
-  --red-700: #55251D;
-  --red-800: #3C1C16;
-  --blue-050: #EBF2FF;
-  --blue-100: #D2E2FF;
-  --blue-200: #A0C1FE;
-  --blue-300: #5485E3;
-  --blue-400: #3B68BE;
-  --blue-500: #2B4D8E;
-  --blue-700: #1F345B;
-  --blue-800: #18263F;
-  --orange-050: #FFEEE4;
-  --orange-100: #F8DBC8;
-  --orange-200: #E9B492;
-  --orange-300: #D38046;
-  --orange-400: #A45202;
-  --orange-700: #502A0D;
-  --orange-800: #381F0E;
-  --purple-050: #F5EEFF;
-  --purple-100: #E8DAFE;
-  --purple-200: #CDB2F4;
-  --purple-300: #9C70D3;
-  --purple-400: #7D53AF;
-  --purple-700: #3D2B55;
-  --purple-800: #2C203B;
-  --rose-050: #FFECF1;
-  --rose-100: #FFD4DF;
-  --rose-200: #F7A6BC;
-  --rose-300: #DD6E90;
-  --rose-400: #AC4065;
+  --red-700: #55251d;
+  --red-800: #3c1c16;
+  --blue-050: #ebf2ff;
+  --blue-100: #d2e2ff;
+  --blue-200: #a0c1fe;
+  --blue-300: #5485e3;
+  --blue-400: #3b68be;
+  --blue-500: #2b4d8e;
+  --blue-700: #1f345b;
+  --blue-800: #18263f;
+  --orange-050: #ffeee4;
+  --orange-100: #f8dbc8;
+  --orange-200: #e9b492;
+  --orange-300: #d38046;
+  --orange-400: #a45202;
+  --orange-700: #502a0d;
+  --orange-800: #381f0e;
+  --purple-050: #f5eeff;
+  --purple-100: #e8dafe;
+  --purple-200: #cdb2f4;
+  --purple-300: #9c70d3;
+  --purple-400: #7d53af;
+  --purple-700: #3d2b55;
+  --purple-800: #2c203b;
+  --rose-050: #ffecf1;
+  --rose-100: #ffd4df;
+  --rose-200: #f7a6bc;
+  --rose-300: #dd6e90;
+  --rose-400: #ac4065;
   --rose-700: #532332;
-  --rose-800: #3B1B24;
-  --cyan-050: #E2F6FD;
-  --cyan-100: #CAE7F2;
-  --cyan-200: #95CADF;
-  --cyan-300: #389FC2;
+  --rose-800: #3b1b24;
+  --cyan-050: #e2f6fd;
+  --cyan-100: #cae7f2;
+  --cyan-200: #95cadf;
+  --cyan-300: #389fc2;
   --cyan-400: #027796;
-  --cyan-700: #0A3B4B;
-  --cyan-800: #0E2A34;
-  --olive-050: #F1F4E3;
-  --olive-100: #E0E4CC;
-  --olive-200: #BFC699;
-  --olive-300: #919A4D;
-  --olive-400: #6A731D;
+  --cyan-700: #0a3b4b;
+  --cyan-800: #0e2a34;
+  --olive-050: #f1f4e3;
+  --olive-100: #e0e4cc;
+  --olive-200: #bfc699;
+  --olive-300: #919a4d;
+  --olive-400: #6a731d;
   --olive-700: #343915;
   --olive-800: #262912;
-  --magenta-050: #FFEBFB;
-  --magenta-100: #FAD3F2;
-  --magenta-200: #E8A9DC;
-  --magenta-300: #C56CB7;
-  --magenta-400: #9B468F;
-  --magenta-700: #4B2546;
-  --magenta-800: #351C31;
-  --alpha-ink-05: rgba(24,27,26,0.05);
-  --alpha-ink-10: rgba(24,27,26,0.1);
-  --alpha-ink-20: rgba(24,27,26,0.2);
-  --alpha-ink-30: rgba(24,27,26,0.3);
-  --alpha-ink-40: rgba(24,27,26,0.4);
-  --alpha-ink-90: rgba(24,27,26,0.9);
-  --alpha-white-05: rgba(255,255,255,0.05);
-  --alpha-white-10: rgba(255,255,255,0.1);
-  --alpha-white-20: rgba(255,255,255,0.2);
-  --alpha-white-30: rgba(255,255,255,0.3);
-  --alpha-white-40: rgba(255,255,255,0.4);
-  --alpha-white-90: rgba(255,255,255,0.9);
-  --alpha-mint-05: rgba(24,243,194,0.05);
-  --alpha-mint-10: rgba(24,243,194,0.1);
-  --alpha-mint-20: rgba(24,243,194,0.2);
-  --alpha-mint-30: rgba(24,243,194,0.3);
-  --alpha-mint-40: rgba(24,243,194,0.4);
-  --alpha-mint-90: rgba(24,243,194,0.9);
-  --alpha-green-05: rgba(87,163,70,0.05);
-  --alpha-green-10: rgba(87,163,70,0.1);
-  --alpha-green-20: rgba(87,163,70,0.2);
-  --alpha-green-30: rgba(87,163,70,0.3);
-  --alpha-green-40: rgba(87,163,70,0.4);
-  --alpha-green-90: rgba(87,163,70,0.9);
-  --alpha-yellow-05: rgba(239,184,28,0.05);
-  --alpha-yellow-10: rgba(239,184,28,0.1);
-  --alpha-yellow-20: rgba(239,184,28,0.2);
-  --alpha-yellow-30: rgba(239,184,28,0.3);
-  --alpha-yellow-40: rgba(239,184,28,0.4);
-  --alpha-yellow-90: rgba(239,184,28,0.9);
-  --alpha-red-05: rgba(227,115,96,0.05);
-  --alpha-red-10: rgba(227,115,96,0.1);
-  --alpha-red-20: rgba(227,115,96,0.2);
-  --alpha-red-30: rgba(227,115,96,0.3);
-  --alpha-red-40: rgba(227,115,96,0.4);
-  --alpha-red-90: rgba(227,115,96,0.9);
-  --alpha-blue-05: rgba(84,133,227,0.05);
-  --alpha-blue-10: rgba(84,133,227,0.1);
-  --alpha-blue-20: rgba(84,133,227,0.2);
-  --alpha-blue-30: rgba(84,133,227,0.3);
-  --alpha-blue-40: rgba(84,133,227,0.4);
-  --alpha-blue-90: rgba(84,133,227,0.9);
-  --alpha-orange-05: rgba(211,128,70,0.05);
-  --alpha-orange-10: rgba(211,128,70,0.1);
-  --alpha-orange-20: rgba(211,128,70,0.2);
-  --alpha-orange-30: rgba(211,128,70,0.3);
-  --alpha-orange-40: rgba(211,128,70,0.4);
-  --alpha-orange-90: rgba(211,128,70,0.9);
-  --alpha-purple-05: rgba(156,112,211,0.05);
-  --alpha-purple-10: rgba(156,112,211,0.1);
-  --alpha-purple-20: rgba(156,112,211,0.2);
-  --alpha-purple-30: rgba(156,112,211,0.3);
-  --alpha-purple-40: rgba(156,112,211,0.4);
-  --alpha-purple-90: rgba(156,112,211,0.9);
-  --alpha-rose-05: rgba(221,110,144,0.05);
-  --alpha-rose-10: rgba(221,110,144,0.1);
-  --alpha-rose-20: rgba(221,110,144,0.2);
-  --alpha-rose-30: rgba(221,110,144,0.3);
-  --alpha-rose-40: rgba(221,110,144,0.4);
-  --alpha-rose-90: rgba(221,110,144,0.9);
-  --alpha-cyan-05: rgba(56,159,194,0.05);
-  --alpha-cyan-10: rgba(56,159,194,0.1);
-  --alpha-cyan-20: rgba(56,159,194,0.2);
-  --alpha-cyan-30: rgba(56,159,194,0.3);
-  --alpha-cyan-40: rgba(56,159,194,0.4);
-  --alpha-cyan-90: rgba(56,159,194,0.9);
-  --alpha-olive-05: rgba(145,154,77,0.05);
-  --alpha-olive-10: rgba(145,154,77,0.1);
-  --alpha-olive-20: rgba(145,154,77,0.2);
-  --alpha-olive-30: rgba(145,154,77,0.3);
-  --alpha-olive-40: rgba(145,154,77,0.4);
-  --alpha-olive-90: rgba(145,154,77,0.9);
-  --alpha-magenta-05: rgba(197,108,183,0.05);
-  --alpha-magenta-10: rgba(197,108,183,0.1);
-  --alpha-magenta-20: rgba(197,108,183,0.2);
-  --alpha-magenta-30: rgba(197,108,183,0.3);
-  --alpha-magenta-40: rgba(197,108,183,0.4);
-  --alpha-magenta-90: rgba(197,108,183,0.9);
+  --magenta-050: #ffebfb;
+  --magenta-100: #fad3f2;
+  --magenta-200: #e8a9dc;
+  --magenta-300: #c56cb7;
+  --magenta-400: #9b468f;
+  --magenta-700: #4b2546;
+  --magenta-800: #351c31;
+  --alpha-ink-05: rgba(24, 27, 26, 0.05);
+  --alpha-ink-10: rgba(24, 27, 26, 0.1);
+  --alpha-ink-20: rgba(24, 27, 26, 0.2);
+  --alpha-ink-30: rgba(24, 27, 26, 0.3);
+  --alpha-ink-40: rgba(24, 27, 26, 0.4);
+  --alpha-ink-90: rgba(24, 27, 26, 0.9);
+  --alpha-white-05: rgba(255, 255, 255, 0.05);
+  --alpha-white-10: rgba(255, 255, 255, 0.1);
+  --alpha-white-20: rgba(255, 255, 255, 0.2);
+  --alpha-white-30: rgba(255, 255, 255, 0.3);
+  --alpha-white-40: rgba(255, 255, 255, 0.4);
+  --alpha-white-90: rgba(255, 255, 255, 0.9);
+  --alpha-mint-05: rgba(24, 243, 194, 0.05);
+  --alpha-mint-10: rgba(24, 243, 194, 0.1);
+  --alpha-mint-20: rgba(24, 243, 194, 0.2);
+  --alpha-mint-30: rgba(24, 243, 194, 0.3);
+  --alpha-mint-40: rgba(24, 243, 194, 0.4);
+  --alpha-mint-90: rgba(24, 243, 194, 0.9);
+  --alpha-green-05: rgba(87, 163, 70, 0.05);
+  --alpha-green-10: rgba(87, 163, 70, 0.1);
+  --alpha-green-20: rgba(87, 163, 70, 0.2);
+  --alpha-green-30: rgba(87, 163, 70, 0.3);
+  --alpha-green-40: rgba(87, 163, 70, 0.4);
+  --alpha-green-90: rgba(87, 163, 70, 0.9);
+  --alpha-yellow-05: rgba(239, 184, 28, 0.05);
+  --alpha-yellow-10: rgba(239, 184, 28, 0.1);
+  --alpha-yellow-20: rgba(239, 184, 28, 0.2);
+  --alpha-yellow-30: rgba(239, 184, 28, 0.3);
+  --alpha-yellow-40: rgba(239, 184, 28, 0.4);
+  --alpha-yellow-90: rgba(239, 184, 28, 0.9);
+  --alpha-red-05: rgba(227, 115, 96, 0.05);
+  --alpha-red-10: rgba(227, 115, 96, 0.1);
+  --alpha-red-20: rgba(227, 115, 96, 0.2);
+  --alpha-red-30: rgba(227, 115, 96, 0.3);
+  --alpha-red-40: rgba(227, 115, 96, 0.4);
+  --alpha-red-90: rgba(227, 115, 96, 0.9);
+  --alpha-blue-05: rgba(84, 133, 227, 0.05);
+  --alpha-blue-10: rgba(84, 133, 227, 0.1);
+  --alpha-blue-20: rgba(84, 133, 227, 0.2);
+  --alpha-blue-30: rgba(84, 133, 227, 0.3);
+  --alpha-blue-40: rgba(84, 133, 227, 0.4);
+  --alpha-blue-90: rgba(84, 133, 227, 0.9);
+  --alpha-orange-05: rgba(211, 128, 70, 0.05);
+  --alpha-orange-10: rgba(211, 128, 70, 0.1);
+  --alpha-orange-20: rgba(211, 128, 70, 0.2);
+  --alpha-orange-30: rgba(211, 128, 70, 0.3);
+  --alpha-orange-40: rgba(211, 128, 70, 0.4);
+  --alpha-orange-90: rgba(211, 128, 70, 0.9);
+  --alpha-purple-05: rgba(156, 112, 211, 0.05);
+  --alpha-purple-10: rgba(156, 112, 211, 0.1);
+  --alpha-purple-20: rgba(156, 112, 211, 0.2);
+  --alpha-purple-30: rgba(156, 112, 211, 0.3);
+  --alpha-purple-40: rgba(156, 112, 211, 0.4);
+  --alpha-purple-90: rgba(156, 112, 211, 0.9);
+  --alpha-rose-05: rgba(221, 110, 144, 0.05);
+  --alpha-rose-10: rgba(221, 110, 144, 0.1);
+  --alpha-rose-20: rgba(221, 110, 144, 0.2);
+  --alpha-rose-30: rgba(221, 110, 144, 0.3);
+  --alpha-rose-40: rgba(221, 110, 144, 0.4);
+  --alpha-rose-90: rgba(221, 110, 144, 0.9);
+  --alpha-cyan-05: rgba(56, 159, 194, 0.05);
+  --alpha-cyan-10: rgba(56, 159, 194, 0.1);
+  --alpha-cyan-20: rgba(56, 159, 194, 0.2);
+  --alpha-cyan-30: rgba(56, 159, 194, 0.3);
+  --alpha-cyan-40: rgba(56, 159, 194, 0.4);
+  --alpha-cyan-90: rgba(56, 159, 194, 0.9);
+  --alpha-olive-05: rgba(145, 154, 77, 0.05);
+  --alpha-olive-10: rgba(145, 154, 77, 0.1);
+  --alpha-olive-20: rgba(145, 154, 77, 0.2);
+  --alpha-olive-30: rgba(145, 154, 77, 0.3);
+  --alpha-olive-40: rgba(145, 154, 77, 0.4);
+  --alpha-olive-90: rgba(145, 154, 77, 0.9);
+  --alpha-magenta-05: rgba(197, 108, 183, 0.05);
+  --alpha-magenta-10: rgba(197, 108, 183, 0.1);
+  --alpha-magenta-20: rgba(197, 108, 183, 0.2);
+  --alpha-magenta-30: rgba(197, 108, 183, 0.3);
+  --alpha-magenta-40: rgba(197, 108, 183, 0.4);
+  --alpha-magenta-90: rgba(197, 108, 183, 0.9);
 }
-:root{
+:root {
   color-scheme: light dark;
   --bg-default: light-dark(var(--grey-000), var(--grey-900));
   --bg-raised: light-dark(var(--grey-000), var(--grey-750));
@@ -214,14 +214,20 @@
   --brand-control: light-dark(var(--mint-300), var(--mint-150));
   --brand-on-control: light-dark(var(--grey-000), var(--grey-900));
   --status-success-subtle: light-dark(var(--green-050), var(--green-800));
-  --status-success-border-subtle: light-dark(var(--green-100), var(--green-700));
+  --status-success-border-subtle: light-dark(
+    var(--green-100),
+    var(--green-700)
+  );
   --status-success-on-subtle: light-dark(var(--green-500), var(--green-200));
   --status-success-fg: light-dark(var(--green-300), var(--green-200));
   --status-success-border: light-dark(var(--green-300), var(--green-200));
   --status-success-fill: var(--green-300);
   --status-success-on-fill: var(--grey-000);
   --status-warning-subtle: light-dark(var(--yellow-050), var(--yellow-800));
-  --status-warning-border-subtle: light-dark(var(--yellow-100), var(--yellow-700));
+  --status-warning-border-subtle: light-dark(
+    var(--yellow-100),
+    var(--yellow-700)
+  );
   --status-warning-on-subtle: light-dark(var(--yellow-500), var(--yellow-200));
   --status-warning-fg: light-dark(var(--yellow-300), var(--yellow-200));
   --status-warning-border: light-dark(var(--yellow-300), var(--yellow-200));
@@ -285,7 +291,10 @@
   --category-06-fill: var(--olive-300);
   --category-06-on-fill: var(--grey-000);
   --category-07-subtle: light-dark(var(--magenta-050), var(--magenta-800));
-  --category-07-border-subtle: light-dark(var(--magenta-100), var(--magenta-700));
+  --category-07-border-subtle: light-dark(
+    var(--magenta-100),
+    var(--magenta-700)
+  );
   --category-07-on-subtle: light-dark(var(--magenta-400), var(--magenta-200));
   --category-07-fg: light-dark(var(--magenta-300), var(--magenta-200));
   --category-07-border: light-dark(var(--magenta-300), var(--magenta-200));
@@ -316,8 +325,14 @@
   --state-ghost-press: light-dark(var(--alpha-ink-20), var(--alpha-white-30));
   --state-hover-on-fill: var(--alpha-ink-10);
   --state-press-on-fill: var(--alpha-ink-20);
-  --state-hover-on-inverse: light-dark(var(--alpha-white-10), var(--alpha-ink-05));
-  --state-press-on-inverse: light-dark(var(--alpha-white-20), var(--alpha-ink-10));
+  --state-hover-on-inverse: light-dark(
+    var(--alpha-white-10),
+    var(--alpha-ink-05)
+  );
+  --state-press-on-inverse: light-dark(
+    var(--alpha-white-20),
+    var(--alpha-ink-10)
+  );
   --state-selected: light-dark(var(--alpha-mint-05), var(--alpha-mint-10));
   --state-scrim: var(--alpha-ink-40);
   --border-default: light-dark(var(--alpha-ink-10), var(--alpha-white-10));
@@ -335,69 +350,174 @@
   --category-06-press: light-dark(var(--alpha-ink-10), var(--alpha-white-20));
   --category-07-hover: light-dark(var(--alpha-ink-05), var(--alpha-white-10));
   --category-07-press: light-dark(var(--alpha-ink-10), var(--alpha-white-20));
-  --category-other-hover: light-dark(var(--alpha-ink-05), var(--alpha-white-10));
-  --category-other-press: light-dark(var(--alpha-ink-10), var(--alpha-white-20));
+  --category-other-hover: light-dark(
+    var(--alpha-ink-05),
+    var(--alpha-white-10)
+  );
+  --category-other-press: light-dark(
+    var(--alpha-ink-10),
+    var(--alpha-white-20)
+  );
   --brand-hover: light-dark(var(--alpha-mint-05), var(--alpha-mint-10));
   --brand-press: light-dark(var(--alpha-mint-10), var(--alpha-mint-20));
   --category-01-hover: light-dark(var(--alpha-mint-05), var(--alpha-mint-10));
   --category-01-press: light-dark(var(--alpha-mint-10), var(--alpha-mint-20));
-  --status-success-hover: light-dark(var(--alpha-green-05), var(--alpha-green-10));
-  --status-success-press: light-dark(var(--alpha-green-10), var(--alpha-green-20));
-  --status-warning-hover: light-dark(var(--alpha-yellow-05), var(--alpha-yellow-10));
-  --status-warning-press: light-dark(var(--alpha-yellow-10), var(--alpha-yellow-20));
+  --status-success-hover: light-dark(
+    var(--alpha-green-05),
+    var(--alpha-green-10)
+  );
+  --status-success-press: light-dark(
+    var(--alpha-green-10),
+    var(--alpha-green-20)
+  );
+  --status-warning-hover: light-dark(
+    var(--alpha-yellow-05),
+    var(--alpha-yellow-10)
+  );
+  --status-warning-press: light-dark(
+    var(--alpha-yellow-10),
+    var(--alpha-yellow-20)
+  );
   --status-danger-hover: light-dark(var(--alpha-red-05), var(--alpha-red-10));
   --status-danger-press: light-dark(var(--alpha-red-10), var(--alpha-red-20));
   --status-info-hover: light-dark(var(--alpha-blue-05), var(--alpha-blue-10));
   --status-info-press: light-dark(var(--alpha-blue-10), var(--alpha-blue-20));
   --brand-tint: light-dark(var(--alpha-mint-20), var(--alpha-mint-30));
-  --status-success-tint: light-dark(var(--alpha-green-20), var(--alpha-green-30));
-  --status-warning-tint: light-dark(var(--alpha-yellow-20), var(--alpha-yellow-30));
+  --status-success-tint: light-dark(
+    var(--alpha-green-20),
+    var(--alpha-green-30)
+  );
+  --status-warning-tint: light-dark(
+    var(--alpha-yellow-20),
+    var(--alpha-yellow-30)
+  );
   --status-danger-tint: light-dark(var(--alpha-red-20), var(--alpha-red-30));
   --status-info-tint: light-dark(var(--alpha-blue-10), var(--alpha-blue-20));
   --category-01-tint: light-dark(var(--alpha-mint-20), var(--alpha-mint-30));
-  --category-02-tint: light-dark(var(--alpha-orange-20), var(--alpha-orange-30));
-  --category-03-tint: light-dark(var(--alpha-purple-20), var(--alpha-purple-30));
+  --category-02-tint: light-dark(
+    var(--alpha-orange-20),
+    var(--alpha-orange-30)
+  );
+  --category-03-tint: light-dark(
+    var(--alpha-purple-20),
+    var(--alpha-purple-30)
+  );
   --category-04-tint: light-dark(var(--alpha-rose-20), var(--alpha-rose-30));
   --category-05-tint: light-dark(var(--alpha-cyan-20), var(--alpha-cyan-30));
   --category-06-tint: light-dark(var(--alpha-olive-20), var(--alpha-olive-30));
-  --category-07-tint: light-dark(var(--alpha-magenta-20), var(--alpha-magenta-30));
+  --category-07-tint: light-dark(
+    var(--alpha-magenta-20),
+    var(--alpha-magenta-30)
+  );
   --category-other-tint: light-dark(var(--alpha-ink-05), var(--alpha-white-10));
   --brand-ghost-hover: light-dark(var(--alpha-mint-10), var(--alpha-mint-20));
   --brand-ghost-press: light-dark(var(--alpha-mint-20), var(--alpha-mint-30));
-  --status-success-ghost-hover: light-dark(var(--alpha-green-10), var(--alpha-green-20));
-  --status-success-ghost-press: light-dark(var(--alpha-green-20), var(--alpha-green-30));
-  --status-warning-ghost-hover: light-dark(var(--alpha-yellow-10), var(--alpha-yellow-20));
-  --status-warning-ghost-press: light-dark(var(--alpha-yellow-20), var(--alpha-yellow-30));
-  --status-danger-ghost-hover: light-dark(var(--alpha-red-10), var(--alpha-red-20));
-  --status-danger-ghost-press: light-dark(var(--alpha-red-20), var(--alpha-red-30));
-  --status-info-ghost-hover: light-dark(var(--alpha-blue-10), var(--alpha-blue-20));
-  --status-info-ghost-press: light-dark(var(--alpha-blue-20), var(--alpha-blue-30));
-  --category-01-ghost-hover: light-dark(var(--alpha-mint-10), var(--alpha-mint-20));
-  --category-01-ghost-press: light-dark(var(--alpha-mint-20), var(--alpha-mint-30));
-  --category-02-ghost-hover: light-dark(var(--alpha-orange-10), var(--alpha-orange-20));
-  --category-02-ghost-press: light-dark(var(--alpha-orange-20), var(--alpha-orange-30));
-  --category-03-ghost-hover: light-dark(var(--alpha-purple-10), var(--alpha-purple-20));
-  --category-03-ghost-press: light-dark(var(--alpha-purple-20), var(--alpha-purple-30));
-  --category-04-ghost-hover: light-dark(var(--alpha-rose-10), var(--alpha-rose-20));
-  --category-04-ghost-press: light-dark(var(--alpha-rose-20), var(--alpha-rose-30));
-  --category-05-ghost-hover: light-dark(var(--alpha-cyan-10), var(--alpha-cyan-20));
-  --category-05-ghost-press: light-dark(var(--alpha-cyan-20), var(--alpha-cyan-30));
-  --category-06-ghost-hover: light-dark(var(--alpha-olive-10), var(--alpha-olive-20));
-  --category-06-ghost-press: light-dark(var(--alpha-olive-20), var(--alpha-olive-30));
-  --category-07-ghost-hover: light-dark(var(--alpha-magenta-10), var(--alpha-magenta-20));
-  --category-07-ghost-press: light-dark(var(--alpha-magenta-20), var(--alpha-magenta-30));
-  --category-other-ghost-hover: light-dark(var(--alpha-ink-10), var(--alpha-white-20));
-  --category-other-ghost-press: light-dark(var(--alpha-ink-20), var(--alpha-white-30));
-  --state-disabled-opacity: 0.40;
+  --status-success-ghost-hover: light-dark(
+    var(--alpha-green-10),
+    var(--alpha-green-20)
+  );
+  --status-success-ghost-press: light-dark(
+    var(--alpha-green-20),
+    var(--alpha-green-30)
+  );
+  --status-warning-ghost-hover: light-dark(
+    var(--alpha-yellow-10),
+    var(--alpha-yellow-20)
+  );
+  --status-warning-ghost-press: light-dark(
+    var(--alpha-yellow-20),
+    var(--alpha-yellow-30)
+  );
+  --status-danger-ghost-hover: light-dark(
+    var(--alpha-red-10),
+    var(--alpha-red-20)
+  );
+  --status-danger-ghost-press: light-dark(
+    var(--alpha-red-20),
+    var(--alpha-red-30)
+  );
+  --status-info-ghost-hover: light-dark(
+    var(--alpha-blue-10),
+    var(--alpha-blue-20)
+  );
+  --status-info-ghost-press: light-dark(
+    var(--alpha-blue-20),
+    var(--alpha-blue-30)
+  );
+  --category-01-ghost-hover: light-dark(
+    var(--alpha-mint-10),
+    var(--alpha-mint-20)
+  );
+  --category-01-ghost-press: light-dark(
+    var(--alpha-mint-20),
+    var(--alpha-mint-30)
+  );
+  --category-02-ghost-hover: light-dark(
+    var(--alpha-orange-10),
+    var(--alpha-orange-20)
+  );
+  --category-02-ghost-press: light-dark(
+    var(--alpha-orange-20),
+    var(--alpha-orange-30)
+  );
+  --category-03-ghost-hover: light-dark(
+    var(--alpha-purple-10),
+    var(--alpha-purple-20)
+  );
+  --category-03-ghost-press: light-dark(
+    var(--alpha-purple-20),
+    var(--alpha-purple-30)
+  );
+  --category-04-ghost-hover: light-dark(
+    var(--alpha-rose-10),
+    var(--alpha-rose-20)
+  );
+  --category-04-ghost-press: light-dark(
+    var(--alpha-rose-20),
+    var(--alpha-rose-30)
+  );
+  --category-05-ghost-hover: light-dark(
+    var(--alpha-cyan-10),
+    var(--alpha-cyan-20)
+  );
+  --category-05-ghost-press: light-dark(
+    var(--alpha-cyan-20),
+    var(--alpha-cyan-30)
+  );
+  --category-06-ghost-hover: light-dark(
+    var(--alpha-olive-10),
+    var(--alpha-olive-20)
+  );
+  --category-06-ghost-press: light-dark(
+    var(--alpha-olive-20),
+    var(--alpha-olive-30)
+  );
+  --category-07-ghost-hover: light-dark(
+    var(--alpha-magenta-10),
+    var(--alpha-magenta-20)
+  );
+  --category-07-ghost-press: light-dark(
+    var(--alpha-magenta-20),
+    var(--alpha-magenta-30)
+  );
+  --category-other-ghost-hover: light-dark(
+    var(--alpha-ink-10),
+    var(--alpha-white-20)
+  );
+  --category-other-ghost-press: light-dark(
+    var(--alpha-ink-20),
+    var(--alpha-white-30)
+  );
+  --state-disabled-opacity: 0.4;
   --focus-ring: 0 0 0 2px var(--fg-default);
 }
-[data-theme="light"]{
+[data-theme="light"] {
   color-scheme: light;
 }
-[data-theme="dark"]{
+[data-theme="dark"] {
   color-scheme: dark;
 }
-:root{
+:root {
   --space-0: 0px;
   --space-1: 1px;
   --space-2: 2px;
@@ -465,7 +585,7 @@
   --tracking-display-2-x-large: -0.03em;
   --tracking-display-x-large: -0.025em;
   --tracking-tight: -0.01em;
-  --tracking-normal: 0.0em;
+  --tracking-normal: 0em;
   --tracking-label-x-large: 0.1em;
   --tracking-label-large: 0.12em;
   --tracking-label-medium: 0.14em;
@@ -477,10 +597,10 @@
   --duration-slow: 240ms;
   --duration-slower: 400ms;
   --duration-slowest: 700ms;
-  --easing-standard: cubic-bezier(0.2,0,0.38,0.9);
-  --easing-entrance: cubic-bezier(0,0,0.38,0.9);
-  --easing-exit: cubic-bezier(0.2,0,1,0.9);
-  --easing-expressive: cubic-bezier(0.4,0.14,0.3,1);
+  --easing-standard: cubic-bezier(0.2, 0, 0.38, 0.9);
+  --easing-entrance: cubic-bezier(0, 0, 0.38, 0.9);
+  --easing-exit: cubic-bezier(0.2, 0, 1, 0.9);
+  --easing-expressive: cubic-bezier(0.4, 0.14, 0.3, 1);
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 1024px;
@@ -497,13 +617,13 @@
   --layer-popover: 400;
   --layer-toast: 500;
   --layer-tooltip: 600;
-  --family-sans: 'Figtree', -apple-system, BlinkMacSystemFont, sans-serif;
-  --family-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --family-sans: "Figtree", -apple-system, BlinkMacSystemFont, sans-serif;
+  --family-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
   --weight-regular: 400;
   --weight-medium: 500;
   --weight-semibold: 600;
 }
-:root{
+:root {
   --space-row-y: var(--space-12);
   --space-stack-tight: var(--space-8);
   --space-stack: var(--space-16);
@@ -606,19 +726,47 @@
   --text-mark-tracking: var(--tracking-normal);
   --text-mark-transform: none;
 }
-:root{
-  --elevation-low: 0 0.5px 0.9px light-dark(rgba(24,27,26,0.045), rgba(0,0,0,0.3)), 0 0.4px 1.0px -0.3px light-dark(rgba(24,27,26,0.055), rgba(0,0,0,0.3)),
-      0 1.6px 2.5px -0.7px light-dark(rgba(24,27,26,0.047), rgba(0,0,0,0.258)), 0 3.4px 5.0px -1.0px light-dark(rgba(24,27,26,0.041), rgba(0,0,0,0.222));
-  --elevation-mid: 0 0.5px 1.0px light-dark(rgba(24,27,26,0.05), rgba(0,0,0,0.34)), 0 0.7px 1.4px -0.9px light-dark(rgba(24,27,26,0.055), rgba(0,0,0,0.28)),
-      0 2.7px 4.0px -1.8px light-dark(rgba(24,27,26,0.047), rgba(0,0,0,0.241)), 0 5.8px 8.2px -2.7px light-dark(rgba(24,27,26,0.041), rgba(0,0,0,0.207)),
-      0 10.0px 13.9px -3.6px light-dark(rgba(24,27,26,0.035), rgba(0,0,0,0.178)), 0 15.3px 21.1px -4.5px light-dark(rgba(24,27,26,0.03), rgba(0,0,0,0.153));
-  --elevation-high: 0 0.5px 1.0px light-dark(rgba(24,27,26,0.05), rgba(0,0,0,0.36)), 0 1.6px 2.5px -2.3px light-dark(rgba(24,27,26,0.058), rgba(0,0,0,0.3)),
-      0 5.9px 8.4px -4.7px light-dark(rgba(24,27,26,0.05), rgba(0,0,0,0.258)), 0 12.8px 17.6px -7.0px light-dark(rgba(24,27,26,0.043), rgba(0,0,0,0.222)),
-      0 22.0px 30.1px -9.3px light-dark(rgba(24,27,26,0.037), rgba(0,0,0,0.191)), 0 33.7px 45.8px -11.7px light-dark(rgba(24,27,26,0.032), rgba(0,0,0,0.164)),
-      0 47.6px 64.7px -14.0px light-dark(rgba(24,27,26,0.027), rgba(0,0,0,0.141));
+:root {
+  --elevation-low:
+    0 0.5px 0.9px light-dark(rgba(24, 27, 26, 0.045), rgba(0, 0, 0, 0.3)),
+    0 0.4px 1px -0.3px light-dark(rgba(24, 27, 26, 0.055), rgba(0, 0, 0, 0.3)),
+    0 1.6px 2.5px -0.7px
+      light-dark(rgba(24, 27, 26, 0.047), rgba(0, 0, 0, 0.258)),
+    0 3.4px 5px -1px light-dark(rgba(24, 27, 26, 0.041), rgba(0, 0, 0, 0.222));
+  --elevation-mid:
+    0 0.5px 1px light-dark(rgba(24, 27, 26, 0.05), rgba(0, 0, 0, 0.34)),
+    0 0.7px 1.4px -0.9px
+      light-dark(rgba(24, 27, 26, 0.055), rgba(0, 0, 0, 0.28)),
+    0 2.7px 4px -1.8px light-dark(rgba(24, 27, 26, 0.047), rgba(0, 0, 0, 0.241)),
+    0 5.8px 8.2px -2.7px
+      light-dark(rgba(24, 27, 26, 0.041), rgba(0, 0, 0, 0.207)),
+    0 10px 13.9px -3.6px
+      light-dark(rgba(24, 27, 26, 0.035), rgba(0, 0, 0, 0.178)),
+    0 15.3px 21.1px -4.5px
+      light-dark(rgba(24, 27, 26, 0.03), rgba(0, 0, 0, 0.153));
+  --elevation-high:
+    0 0.5px 1px light-dark(rgba(24, 27, 26, 0.05), rgba(0, 0, 0, 0.36)),
+    0 1.6px 2.5px -2.3px light-dark(rgba(24, 27, 26, 0.058), rgba(0, 0, 0, 0.3)),
+    0 5.9px 8.4px -4.7px
+      light-dark(rgba(24, 27, 26, 0.05), rgba(0, 0, 0, 0.258)),
+    0 12.8px 17.6px -7px
+      light-dark(rgba(24, 27, 26, 0.043), rgba(0, 0, 0, 0.222)),
+    0 22px 30.1px -9.3px
+      light-dark(rgba(24, 27, 26, 0.037), rgba(0, 0, 0, 0.191)),
+    0 33.7px 45.8px -11.7px
+      light-dark(rgba(24, 27, 26, 0.032), rgba(0, 0, 0, 0.164)),
+    0 47.6px 64.7px -14px
+      light-dark(rgba(24, 27, 26, 0.027), rgba(0, 0, 0, 0.141));
 }
-@media (prefers-reduced-motion: reduce){
-  :root{
+:root {
+  --scrollbar-size: 10px;
+  --scrolltrack-size: 16px;
+  --scrollbar-thumb: var(--border-strong);
+  --scrollbar-track: var(--bg-subtle);
+  --scrollbar-track-border: var(--border-subtle);
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
     --duration-instant: 0ms;
     --duration-fast: 0ms;
     --duration-quick: 0ms;
@@ -627,7 +775,7 @@
     --duration-slower: 0ms;
     --duration-slowest: 0ms;
   }
-  *{
+  * {
     animation-duration: 0ms !important;
     transition-duration: 0ms !important;
   }
