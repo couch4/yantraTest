@@ -24,7 +24,7 @@ Where the blotter needs something the reference doesn't have, propose a choice t
 
 - If the component is still a single file, split it into the folder layout from the conventions' "File structure" (`index.tsx`, `<Name>.styles.ts`, `<Name>.types.ts`, plus `<Name>.stories.tsx` only if the user said yes to stories) and update `ui/index.ts` and any direct imports.
 - Rewrite the styled blocks in `<Name>.styles.ts` from the redline, one part at a time. If the user said yes to stories, add a story per variant and state to `<Name>.stories.tsx`; if no, skip stories entirely (leave any existing stories file as it is). Keep the markup and the behaviour unless the reference needs a different element (a `<button>` for a clickable thing, a `<table>` for tabular data); tell the user about any such change.
-- Use explicit styled-component names in JSX and named imports (`TopBarRoot`, `TopBarBrandLink`), never `S.*` or `Styled.*`. Name new styled exports with the full owner and role; existing generic exports may be aliased at the import. Spell out role names rather than abbreviating them.
+- Import the styles file as a single namespace named after the component (`import * as TopBar from "./TopBar.styles"`) and use parts as `<TopBar.Root>`, `<TopBar.BrandLink>`. Styled exports use short role names spelled out rather than abbreviated — never named imports, aliases, or `S.*`/`Styled.*`.
 - Run every item in `references/fidelity.md` against the diff.
 
 ## 4. Verify

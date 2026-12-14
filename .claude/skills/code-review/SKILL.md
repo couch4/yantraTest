@@ -14,7 +14,7 @@ Checks, each applied to every changed file:
 
 - **A. System fidelity.** Only tokens, the right tier, no `theme.` left in migrated files, every state the reference has, `--focus-ring`, motion tokens and reduced motion. Values match the reference (spot-check against `design/reference.html`).
 - **B. Behaviour and a11y.** Behaviour is unchanged unless the change says why. Semantic elements, keyboard access, ARIA state, no layout shift on hover or load, and no per-row interpolation churn. Existing tests were not edited to pass.
-- **Naming.** Styled components use explicit owner-and-role names in JSX and named imports (`TopBarRoot`, `BadgeLabel`), not `S.*` or `Styled.*`. New styled exports use full names directly; aliases are acceptable for existing generic exports. Role names are spelled out rather than abbreviated.
+- **Naming.** Styled components are imported as a single namespace named after the component (`import * as Badge from "./Badge.styles"`) and used as `<Badge.Root>`, `<Badge.Label>`. Styled exports use short role names (`Root`, `Label`); the namespace gives context, so concise names are fine where the role is unambiguous — never named imports, aliases, or `S.*`/`Styled.*`.
 - **C. Constraints.** Light theme only. No new component or CSS library. `tokens.css` and the API (`src/`, Python) untouched. `docs/AUDIT.md`, `docs/DECISIONS.md` and `docs/AI_USAGE.md` untouched. `npm run typecheck && npm run test` pass.
 
 Report findings ranked by severity, each with `path:line` and a one-line reason. List them before you fix anything, then fix only the clearly in-scope ones, or hand them to `code-fix`.

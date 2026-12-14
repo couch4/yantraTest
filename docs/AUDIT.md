@@ -56,8 +56,16 @@ Status Badge;
 
 A few paragraphs: what you'd change next to make the page feel like it belongs in Arch, in what order and why, what's missing from the system to get there, and what you'd ask design before starting.
 
+- i'd add all the status bars above and below the trade table... along with keyboard navigation support
+- i'd make sure the drawers stacked on the right - instead of overlay
+- i'd add the lefthand drawer/menu
+- I'd flesh out the internal tarde info drawers with the relevant data - that obviously doesn't seem to be currently available in the backend... a lot of it has been added for aesthetics with hardcoded data, but this should definitely be fully dynamic.
+- UI is pretty sparse. Probably less of an issue in dark mode (and perhaps just my sensibilities), but in light mode it's very "bright!" Storybook agrees with a bunch of serious colour contrast issues when testing some of the table stories in Accessibility testing.
+- Would we need to virtualise this list? How many rows could this conceivably balloon out to?
+
 ## The system itself
 
 Anything where the system looks wrong, inconsistent, or says nothing about something the product needs.
 
--
+- Scaling type
+- Seems it needs a 4.5/1 contrast audit.

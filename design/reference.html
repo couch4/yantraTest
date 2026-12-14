@@ -666,9 +666,13 @@
   --table-select-w:calc(var(--space-12) + var(--control-sm-height) + var(--space-8)); 
   --topbar-search-w:520px;                        
   --thread-measure:760px;                         
-  --status-danger-fg-on-inverse:light-dark(var(--red-200), var(--red-300));      
-  --status-success-fg-on-inverse:light-dark(var(--green-200), var(--green-300)); 
-  --focus-ring-inset:inset 0 0 0 2px var(--fg-default); 
+  --status-danger-fg-on-inverse:light-dark(var(--red-200), var(--red-300));
+  --status-success-fg-on-inverse:light-dark(var(--green-200), var(--green-300));
+  --focus-ring-inset:inset 0 0 0 2px var(--fg-default);
+
+  --scrollbar-size:10px; --scrolltrack-size:16px;
+  --scrollbar-thumb:var(--border-strong); --scrollbar-track:var(--bg-sunken);
+  --scrollbar-track-border:var(--border-subtle);
 }
 
 @media (prefers-contrast: more){
@@ -2107,11 +2111,11 @@ td:has(> .inline-add:not([data-filled])){overflow:visible}
 }
 .grid.haschat .center{overflow-x:auto}
 .grid.haschat .center .rows{min-width:var(--listmin)}
-.center::-webkit-scrollbar{width:0; height:10px} 
-.center::-webkit-scrollbar-track{background:var(--bg-sunken)}
+.center::-webkit-scrollbar{width:0; height:var(--scrollbar-size)}
+.center::-webkit-scrollbar-track{background:var(--scrollbar-track)}
 .center::-webkit-scrollbar-thumb{
-  background:var(--border-strong); border-radius:var(--radius-mark); corner-shape:var(--corner-shape-round);
-  border:var(--border-width-rule) solid var(--bg-sunken);
+  background:var(--scrollbar-thumb); border-radius:var(--radius-mark); corner-shape:var(--corner-shape-round);
+  border:var(--border-width-rule) solid var(--scrollbar-track);
 }
 .cgl{flex:0 0 auto}
 .icon-button.cxb{margin-left:auto}

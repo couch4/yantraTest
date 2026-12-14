@@ -19,7 +19,7 @@ Write the props type in `<Name>.types.ts` and a one-line usage before any styles
 
 - Folder: `frontend/src/components/ui/<Name>/` with `index.tsx` (`"use client"`, the component), `<Name>.styles.ts`, `<Name>.types.ts` and `<Name>.stories.tsx`, laid out as in the conventions' "File structure". Export it from `ui/index.ts`. Composed, page-specific parts stay with the consumer.
 - Styles go in `<Name>.styles.ts` and come from a redline of the reference counterpart (`design-to-code` step 2), with every state the reference shows.
-- Export styled components with explicit owner-and-role names (`BadgeRoot`, `BadgeLabel`, `TopBarBrandLink`) and import them by name into JSX. Do not use style namespaces (`S.Root`, `Styled.Root`) or generic new export names (`Root`, `Label`). Spell out role names, such as `ButtonChevron`.
+- Export styled components by short role name (`Root`, `Label`, `Chevron`) and import the styles file as a single namespace named after the component: `import * as Badge from "./Badge.styles"`. JSX reads `<Badge.Root><Badge.Label>…</Badge.Label></Badge.Root>`. Spell out role names, such as `Chevron` not `Chev`. When the namespace collides with the exported component function, declare it as `function <Name>Component(...)` and re-export at the end: `export { <Name>Component as <Name> }`.
 - Keyboard: anything clickable is reachable by Tab and works with Enter/Space; roving focus or arrow keys only where the reference has them (tabs, segmented controls).
 
 ## 4. Verify
